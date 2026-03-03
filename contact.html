@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/test/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <h1 class="navbar__logo">Contact Me</h1>
+        <div class="navbar__links">
+          <a href="/index.html">Home</a>
+          <a href="/test/dashboard.html">Dashboard</a>
+          <a href="/login.html">Login</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <p>Want to chat? Fill out the form below</p>
+      <form class="form">
+        <hr />
+        <div>
+          <label for="text">First Name</label>
+          <input id="text" type="text" placeholder="John" />
+        </div>
+        <hr />
+        <div>
+          <label for="text">Last Name</label>
+          <input id="text" type="text" placeholder="Doe" />
+        </div>
+        <hr />
+        <div>
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="johndoe123@gmail.com" />
+        </div>
+        <hr />
+        <div>
+          <label for="text">Message</label>
+          <textarea
+            id="text"
+            rows="4"
+            cols="30"
+            placeholder="Write whatever comes to mind!"
+          ></textarea>
+        </div>
+        <hr />
+        <div>
+          <p>Prefered contact method</p>
+          <input
+            type="radio"
+            id="contactChoice1"
+            name="contact"
+            value="email"
+          />Email <br />
+          <input
+            type="radio"
+            id="contactChoice2"
+            name="contact"
+            value="phone"
+          />Phone
+        </div>
+        <hr />
+        <div>
+          <p>What are you interested in?</p>
+          <input
+            type="checkbox"
+            id="interest1"
+            name="interest1"
+            value="coding"
+          />Coding <br />
+          <input
+            type="checkbox"
+            id="interest2"
+            name="interest2"
+            value="design"
+          />Design
+        </div>
+        <hr />
+        <div class="form__submit-button">
+          <button type="button">Submit</button>
+        </div>
+      </form>
+    </main>
+    <footer>Thank you for reaching out!</footer>
+  </body>
+</html>

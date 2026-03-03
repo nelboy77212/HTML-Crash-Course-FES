@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/test/style.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="menu">
+      <h1 class="menu__logo">To do list</h1>
+      <div class="menu__links">
+        <a href="/index.html">Home</a>
+        <a href="/contact.html">Contact Me</a>
+        <a href="/login.html">Login</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <div class="banner">
+        <h2>Welcome Back!</h2>
+        <p>This banner animates when the page loads.</p>
+      </div>
+      <p>Let's get this stuff done by EOY.</p>
+      <div class="card">
+        <img class="card__image"
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/640px-Google_2015_logo.svg.png"
+          alt="Google Logo">
+      </div>
+      <div class="card">
+        <img class="card__image" src="../assets/dashboard/discord.png" alt="Discord Logo">
+      </div>
+      <div class="card">
+        <img class="card__image" src="./about.jpg" alt="Image of a person typing on a laptop in a cafe">
+      </div>
+      <h2>My To Do List</h2>
+      <ul class="todo-list">
+        <li class="todo-list__item">Land 100k+ job</li>
+        <li class="todo-list__item">Finish Frontend Simplified</li>
+        <li class="todo-list__item">Network with other people in the Discord server</li>
+      </ul>
+    </section>
+    <section>
+      <h2>In Order to Land a 100k+ job</h2>
+      <ol class="ordered-todo-list">
+        <li class="ordered-todo-list-item--1">Finish Frontened Simplified</li>
+        <li class="ordered-todo-list-item--2">Study for Interviews</li>
+        <li class="ordered-todo-list-item--3">Apply for jobs</li>
+      </ol>
+    </section>
+    <div class="flow_card">
+      <img src="/test/about.jpg" alt="Product">
+      <span class="badge">SALE</span>
+    </div>
+    <div class="overflow_card">
+      <img src="/assets/laptop.png" alt="Product">
+      <div class="overlay">SALE</div>
+    </div>
+    <section class="gallery">
+      <div class="gallery_card">
+        <img src="/assets/laptop.png" alt="Card 1">
+        <h2>Project One</h2>
+        <p>Clean and Minimal layout.</p>
+        <button>View Details</button>
+      </div>
+      <div class="gallery_card">
+        <img src="/assets/laptop.png" alt="Card 2">
+        <h2>Project Two</h2>
+        <p>Flexible and responsive design.</p>
+        <button>View Details</button>
+      </div>
+      <div class="gallery_card">
+        <img src="/assets/laptop.png" alt="Card 3">
+        <h2>Project Three</h2>
+        <p>Built using Flexbox Principles.</p>
+        <button>View Details</button>
+      </div>
+    </section>
+    <div class="modal">
+      <h2>Welcome!</h2>
+      <p>This is your first modal window.</p>
+      <button>Close</button>
+    </div>
+    <div class="tooltip-container">
+      <button>Hover Me</button>
+      <span class="tooltip"> I'm a tooltip!</span>
+    </div>
+    <div class="scaled_container">
+      <div class="scaled_card">
+        <h3>Card One</h3>
+        <p>This card adjusts based on screen size.</p>
+      </div>
+      <div class="scaled_card">
+        <h3>Card Two</h3>
+        <p>Try resizing your browser window.</p>
+      </div>
+      <div class="scaled_card">
+        <h3>Card Three</h3>
+        <p>Responsive design in action.</p>
+      </div>
+    </div>
+    <button class="cta">Click Me</button>
+  </main>
+  <footer>Copyright Terms & Conditions</footer>
+</body>
+
+</html>

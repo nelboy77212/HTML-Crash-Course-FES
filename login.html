@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="/test/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <h1 class="navbar__logo">Login</h1>
+        <div class="navbar__links">
+          <a href="/index.html">Home</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <hr />
+      <form>
+        <div>
+          <label for="email">Email</label>
+          <input
+            id="email"
+            type="email"
+            required
+            placeholder="johndoe123@gmail.com"
+          />
+        </div>
+        <hr />
+        <div>
+          <label for="password">Password</label>
+          <input id="password" type="password" />
+        </div>
+        <hr />
+        <div>
+          <label for="password">Confirm <span>Password</span></label>
+          <input id="password" type="password" />
+        </div>
+        <hr />
+        <div>
+          <label for="date">Date</label>
+          <input id="date" type="date" />
+        </div>
+        <hr />
+        <div>
+          <label for="text">Message</label>
+          <textarea
+            id="text"
+            rows="4"
+            cols="50"
+            placeholder="Type whatever comes to mind!"
+          ></textarea>
+        </div>
+        <hr />
+        <input type="submit" value="Submit" />
+      </form>
+      <hr />
+    </main>
+    <footer><i> Please login to continue!</i></footer>
+  </body>
+</html>
